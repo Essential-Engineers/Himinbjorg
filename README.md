@@ -2,7 +2,8 @@
 
 **A coding agent that gets the job done on the fewest tokens.**
 
-[![CI](https://github.com/dipankarchettri/Himinbjorg/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dipankarchettri/Himinbjorg/actions/workflows/ci.yml)
+[![CI](https://github.com/Essential-Engineers/Himinbjorg/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Essential-Engineers/Himinbjorg/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Essential-Engineers/Himinbjorg)](https://github.com/Essential-Engineers/Himinbjorg/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Gateway: Bifrost](https://img.shields.io/badge/gateway-Bifrost-6E40C9)](https://github.com/maximhq/bifrost)
@@ -75,7 +76,7 @@ You need Docker with Compose and Python 3.11+, plus a cloud provider key
 model.
 
 ```sh
-pipx install git+https://github.com/dipankarchettri/Himinbjorg.git
+pipx install git+https://github.com/Essential-Engineers/Himinbjorg.git
 cd ~/code/some-project
 himin
 ```
@@ -109,7 +110,7 @@ is in [docs/CONFIGURATION.md](docs/CONFIGURATION.md).
 and keys come from the repository instead:
 
 ```sh
-git clone https://github.com/dipankarchettri/Himinbjorg.git himinbjorg && cd himinbjorg
+git clone https://github.com/Essential-Engineers/Himinbjorg.git himinbjorg && cd himinbjorg
 cp .env.example .env                 # add provider keys here, all optional
 make venv                            # .venv with the agent installed
 make up                              # Bifrost gateway on :8099 + Redis Stack
@@ -163,7 +164,7 @@ each problem. `--no-models` skips the model requests.
 ### VS Code
 
 Install `himinbjorg.vsix` from the
-[releases](https://github.com/dipankarchettri/Himinbjorg/releases), or
+[releases](https://github.com/Essential-Engineers/Himinbjorg/releases), or
 build it from a clone:
 
 ```sh
@@ -260,11 +261,22 @@ Read more: [architecture](docs/02-ARCHITECTURE.md),
 - **The extension needs the agent installed.** It is a front end for
   `himin --serve` and the gateway, not a self-contained package.
 
+## Roadmap
+
+Next up: a gateway without Docker, published packages on PyPI and the VS
+Code Marketplace, and the token levers for any coding agent, as a proxy
+in front of Bifrost and as MCP tools. The full list, and where help is
+wanted, is in [ROADMAP.md](ROADMAP.md); what has shipped is in
+[CHANGELOG.md](CHANGELOG.md).
+
 ## Contributing
 
 Bug reports, results on other models and pull requests are welcome. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for setup, tests and the benchmark,
 and [SECURITY.md](SECURITY.md) to report a vulnerability privately.
+Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
+If you use the results in your own work, [CITATION.cff](CITATION.cff)
+says how to cite them.
 
 ## Acknowledgements
 

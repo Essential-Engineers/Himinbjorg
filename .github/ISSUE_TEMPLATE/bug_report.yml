@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in the agent, the gateway setup or the VS Code extension does not work as described.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. A bypass of the approval gate, the sandbox, redaction or
+        confidential mode is a vulnerability: report it privately through SECURITY.md, not here.
+        Never paste API keys or virtual keys; `himin doctor` output does not contain them.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The task or command you ran, and in which kind of repository.
+      placeholder: |
+        1. himin "..."
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `himin doctor`
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `himin --version`.
+      placeholder: himin 0.6.6
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Provider and model
+      placeholder: openrouter, anthropic/claude-haiku-5.5
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - Terminal (himin)
+        - VS Code extension
+        - himin setup / gateway
+        - Benchmarks
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Ubuntu 24.04, macOS 15

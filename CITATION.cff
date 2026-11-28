@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Himinbjorg or its benchmark results, please cite it as below."
+title: "Himinbjorg: a coding agent that gets the job done on the fewest tokens"
+type: software
+authors:
+  - name: "Essential Engineers"
+  - given-names: "Anusha"
+    family-names: "A"
+  - given-names: "J"
+    family-names: "Bhuvanesh"
+  - given-names: "Dipankar"
+    family-names: "Chettri"
+version: 0.6.6
+date-released: 2026-11-21
+license: MIT
+repository-code: "https://github.com/Essential-Engineers/Himinbjorg"
+keywords:
+  - coding agent
+  - LLM
+  - token efficiency
+  - Bifrost
+  - LLM gateway

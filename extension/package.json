@@ -7,10 +7,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dipankarchettri/Himinbjorg.git",
+    "url": "https://github.com/Essential-Engineers/Himinbjorg.git",
     "directory": "extension"
   },
-  "homepage": "https://github.com/dipankarchettri/Himinbjorg#vs-code",
+  "homepage": "https://github.com/Essential-Engineers/Himinbjorg#vs-code",
+  "bugs": {
+    "url": "https://github.com/Essential-Engineers/Himinbjorg/issues"
+  },
   "engines": {
     "vscode": "^1.95.0"
   },

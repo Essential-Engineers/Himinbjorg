@@ -31,7 +31,7 @@ The threat model and the enforcement points are in
 
 Please do not open a public issue. Report it privately through
 **Report a vulnerability** on the repository's
-[Security tab](https://github.com/dipankarchettri/Himinbjorg/security),
+[Security tab](https://github.com/Essential-Engineers/Himinbjorg/security),
 with the steps to reproduce and what you expected to be refused. Bypasses
 of the approval gate, the sandbox, redaction or confidential mode are the
 most valuable reports.

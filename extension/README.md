@@ -27,7 +27,7 @@ runs as `himin --serve` in the open folder.
 
 ## Setup
 
-1. Install the agent: `pipx install git+https://github.com/dipankarchettri/Himinbjorg.git`.
+1. Install the agent: `pipx install git+https://github.com/Essential-Engineers/Himinbjorg.git`.
 2. Install the extension: download `himinbjorg.vsix` from the latest
    release, then `code --install-extension himinbjorg.vsix`.
 3. Open a repository folder and click the Himinbjorg icon. The first time,

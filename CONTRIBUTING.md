@@ -1,12 +1,30 @@
 # Contributing
 
 Thanks for taking a look. Bug reports, benchmark results on other models
-and pull requests are all welcome.
+and pull requests are all welcome. Everyone taking part follows the
+[code of conduct](CODE_OF_CONDUCT.md).
+
+## How to contribute
+
+1. **Find or open an issue.** Use the templates: bug report, feature
+   request, or benchmark result. For anything larger than a small fix,
+   agree on the approach in the issue before writing code. The
+   [roadmap](ROADMAP.md) lists what is planned and where help is wanted;
+   issues labelled `good first issue` are a gentle start.
+2. **Fork and branch** from `main`, one change per branch.
+3. **Make the change with a test**, and run `make test`.
+4. **Add a line to [CHANGELOG.md](CHANGELOG.md)** under *Unreleased* if
+   users will notice the change.
+5. **Open a pull request** and fill in the template. CI must pass, and a
+   maintainer reviews every pull request before it is merged.
+
+Security problems go through [SECURITY.md](SECURITY.md), never a public
+issue.
 
 ## Set up
 
 ```sh
-git clone https://github.com/dipankarchettri/Himinbjorg.git himinbjorg && cd himinbjorg
+git clone https://github.com/Essential-Engineers/Himinbjorg.git himinbjorg && cd himinbjorg
 cp .env.example .env     # provider keys optional
 make venv                # .venv with the agent installed in editable mode
 make up                  # Bifrost on :8099 + Redis Stack (Docker)
@@ -55,7 +73,7 @@ a model (`make extension-test`, `make bench`, `make proof`) run locally.
 Pushing a `v*` tag builds the wheel, sdist and VSIX and attaches them to a
 GitHub Release. The agent and the extension share one version: set it in
 `pyproject.toml` and with `npm version <x.y.z> --no-git-tag-version` in
-`extension/`, then tag `v<x.y.z>`. `bench/check_versions.py`, run by CI
+`extension/`, move the *Unreleased* notes in `CHANGELOG.md` under the new version, then tag `v<x.y.z>`. `bench/check_versions.py`, run by CI
 and the release workflow, fails when they disagree. Dependabot keeps Python, npm, Actions and Compose
 dependencies current.
 
@@ -80,6 +98,13 @@ infra/            Docker Compose and Bifrost configuration
 docs/             design, research, results and verification notes
 evidence/         committed evidence packs
 ```
+
+## Maintainers
+
+Himinbjorg is maintained by Essential Engineers: Anusha A, J Bhuvanesh
+and Dipankar Chettri. Maintainers triage issues, review pull requests and
+cut releases; decisions are made in the open, in issues and pull
+requests.
 
 ## Style
 
