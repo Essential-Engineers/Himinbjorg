@@ -146,7 +146,7 @@
     "test:unit": "npm run compile && node out/test/resolve.test.js"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
+    "@types/node": "22.20.7",
     "@types/vscode": "1.95.0",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "4.1.0",
